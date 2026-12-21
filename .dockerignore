@@ -1,0 +1,8 @@
+# 빌드에 필요한 것만 컨텍스트에 포함 (Dockerfile 은 pyproject.toml, uv.lock, src/ 만 사용)
+*
+!pyproject.toml
+!uv.lock
+!src/
+
+**/__pycache__/
+**/*.py[cod]
